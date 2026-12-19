@@ -1,0 +1,5 @@
+algorithm,found,path_cost,steps,generated,expanded,max_frontier,time_ms
+BFS,True,176,98,1954,1952,54,5.059
+DFS,True,674,358,689,405,284,1.271
+UCS,True,134,98,1954,1953,73,6.401
+IDS,True,176,98,1233294,1233253,80,4340.806

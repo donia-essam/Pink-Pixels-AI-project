@@ -1,0 +1,4 @@
+algorithm,best_fitness,average_fitness,worst_fitness,runs_reaching_goal,best_cost,average_cost,worst_cost,evaluations_per_run,average_time_ms
+Hill Climbing,514,668.8,813,0/10,,,,30001,1012.3
+Simulated Annealing,314,402.7,555,0/10,,,,30001,964.8
+Genetic Algorithm,188,216.5,361,9/10,188,200.4,220,30200,1179.7

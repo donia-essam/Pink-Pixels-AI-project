@@ -1,0 +1,5 @@
+algorithm,path_cost,steps,generated,expanded,max_frontier,time_ms
+Greedy-Manhattan,200,118,247,136,112,0.631
+Greedy-Euclidean,192,102,197,106,92,0.8
+A*-Manhattan,134,102,1922,1759,211,7.624
+A*-Euclidean,134,98,1884,1848,120,8.801

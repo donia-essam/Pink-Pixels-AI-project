@@ -1,0 +1,13 @@
+algorithm,setting,mean_fitness,best_fitness,runs_reaching_goal_of_5
+Simulated Annealing,t_start=5,461,384,0
+Simulated Annealing,t_start=15,403.8,311,0
+Simulated Annealing,t_start=30,412.8,347,0
+Simulated Annealing,t_start=60,391.4,210,1
+Genetic Algorithm,mutation_rate=0.005,227.6,186,4
+Genetic Algorithm,mutation_rate=0.01,202.4,190,5
+Genetic Algorithm,mutation_rate=0.02,230.8,224,5
+Genetic Algorithm,mutation_rate=0.05,474.2,430,0
+Genetic Algorithm,"population=50, generations=600",279.6,204,3
+Genetic Algorithm,"population=100, generations=300",232.4,206,4
+Genetic Algorithm,"population=200, generations=150",202.4,190,5
+Genetic Algorithm,"chosen: population=200, generations=150, mutation_rate=0.01",202.4,190,5

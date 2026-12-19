@@ -1,0 +1,7 @@
+guard,robot_depth,wins_of_5,caught_of_5,timeout_of_5,average_cost_of_wins,average_nodes_per_game
+Greedy chaser,2,4,1,0,134,851
+Greedy chaser,4,4,1,0,153,4519
+Greedy chaser,6,4,1,0,153,17290
+Minimax guard (depth 4),2,4,1,0,148,4933
+Minimax guard (depth 4),4,3,2,0,144.7,8000
+Minimax guard (depth 4),6,5,0,0,155.6,24325

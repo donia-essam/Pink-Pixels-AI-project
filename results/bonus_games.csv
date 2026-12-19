@@ -1,0 +1,31 @@
+guard,robot_depth,guard_start,outcome,robot_cost,turns,nodes,time_ms
+Greedy chaser,2,"(24, 24)",win,134,101,877,3.1
+Greedy chaser,2,"(30, 30)",win,134,101,883,3.1
+Greedy chaser,2,"(10, 40)",win,134,101,867,2.9
+Greedy chaser,2,"(40, 10)",win,134,101,831,2.8
+Greedy chaser,2,"(44, 44)",caught,107,85,797,2.6
+Greedy chaser,4,"(24, 24)",win,172,139,5291,17.8
+Greedy chaser,4,"(30, 30)",win,172,139,5325,16.1
+Greedy chaser,4,"(10, 40)",win,134,101,4069,12.7
+Greedy chaser,4,"(40, 10)",win,134,101,3882,12.5
+Greedy chaser,4,"(44, 44)",caught,131,81,4027,12.4
+Greedy chaser,6,"(24, 24)",win,172,139,19867,69.3
+Greedy chaser,6,"(30, 30)",win,172,139,20013,58.6
+Greedy chaser,6,"(10, 40)",win,134,101,15090,45.3
+Greedy chaser,6,"(40, 10)",win,134,101,14424,43.3
+Greedy chaser,6,"(44, 44)",caught,131,81,17056,50.0
+Minimax guard (depth 4),2,"(24, 24)",win,162,119,6084,18.5
+Minimax guard (depth 4),2,"(30, 30)",win,162,119,6146,18.8
+Minimax guard (depth 4),2,"(10, 40)",win,134,101,5161,15.8
+Minimax guard (depth 4),2,"(40, 10)",win,134,101,4366,12.9
+Minimax guard (depth 4),2,"(44, 44)",caught,77,55,2910,9.2
+Minimax guard (depth 4),4,"(24, 24)",caught,89,71,5449,16.3
+Minimax guard (depth 4),4,"(30, 30)",caught,89,71,5539,17.2
+Minimax guard (depth 4),4,"(10, 40)",win,134,101,8269,26.2
+Minimax guard (depth 4),4,"(40, 10)",win,134,101,7417,22.6
+Minimax guard (depth 4),4,"(44, 44)",win,166,133,13328,39.4
+Minimax guard (depth 4),6,"(24, 24)",win,172,133,26315,79.4
+Minimax guard (depth 4),6,"(30, 30)",win,172,133,26517,76.1
+Minimax guard (depth 4),6,"(10, 40)",win,134,101,17969,54.0
+Minimax guard (depth 4),6,"(40, 10)",win,134,101,17959,65.7
+Minimax guard (depth 4),6,"(44, 44)",win,166,133,32866,98.9
